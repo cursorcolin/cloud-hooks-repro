@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": ".cursor/hooks/log-hook.sh beforeShellExecution",
+        "timeout": 5
+      }
+    ],
+    "afterShellExecution": [
+      {
+        "command": ".cursor/hooks/log-hook.sh afterShellExecution",
+        "timeout": 5
+      }
+    ],
+    "beforeMCPExecution": [
+      {
+        "command": ".cursor/hooks/log-hook.sh beforeMCPExecution",
+        "timeout": 5
+      }
+    ],
+    "afterMCPExecution": [
+      {
+        "command": ".cursor/hooks/log-hook.sh afterMCPExecution",
+        "timeout": 5
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": ".cursor/hooks/log-hook.sh beforeReadFile",
+        "timeout": 5
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/log-hook.sh afterFileEdit",
+        "timeout": 5
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": ".cursor/hooks/log-hook.sh preToolUse",
+        "timeout": 5
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": ".cursor/hooks/log-hook.sh postToolUse",
+        "timeout": 5
+      }
+    ],
+    "postToolUseFailure": [
+      {
+        "command": ".cursor/hooks/log-hook.sh postToolUseFailure",
+        "timeout": 5
+      }
+    ],
+    "sessionStart": [
+      {
+        "command": ".cursor/hooks/log-hook.sh sessionStart",
+        "timeout": 5
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": ".cursor/hooks/log-hook.sh sessionEnd",
+        "timeout": 5
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": ".cursor/hooks/log-hook.sh beforeSubmitPrompt",
+        "timeout": 5
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": ".cursor/hooks/log-hook.sh afterAgentResponse",
+        "timeout": 5
+      }
+    ],
+    "afterAgentThought": [
+      {
+        "command": ".cursor/hooks/log-hook.sh afterAgentThought",
+        "timeout": 5
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/stop-hook.sh",
+        "timeout": 5
+      }
+    ],
+    "preCompact": [
+      {
+        "command": ".cursor/hooks/log-hook.sh preCompact",
+        "timeout": 5
+      }
+    ],
+    "subagentStart": [
+      {
+        "command": ".cursor/hooks/log-hook.sh subagentStart",
+        "timeout": 5
+      }
+    ],
+    "subagentStop": [
+      {
+        "command": ".cursor/hooks/log-hook.sh subagentStop",
+        "timeout": 5
+      }
+    ]
+  }
+}
