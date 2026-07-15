@@ -4,6 +4,8 @@ Reproduces that cloud agents only fire **tool-level** hooks but skip
 **lifecycle** hooks (`afterAgentResponse`, `stop`, `afterAgentThought`,
 `sessionStart`, `sessionEnd`, `beforeSubmitPrompt`, `preCompact`).
 
+Hook configuration and scripts are in [`.cursor/hooks.json`](.cursor/hooks.json) and [`.cursor/hooks/`](.cursor/hooks/).
+
 ## How to test
 
 1. Open this repo in Cursor and run a cloud agent with any prompt that
